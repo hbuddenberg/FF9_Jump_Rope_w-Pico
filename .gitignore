@@ -1,0 +1,24 @@
+# --- CircuitPython ---
+# The CIRCUITPY drive is a device target; nothing here is generated locally.
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mpy_cache/
+
+# --- Editor / OS ---
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# --- Local agent tooling / caches (not part of the project) ---
+.atl/
+.codegraph/
+
+# --- Secrets ---
+# settings.toml is committed with EMPTY placeholders as a template.
+# If you fill in real WiFi / web-API credentials, uncomment the next line
+# so they are never pushed to a public repo:
+# settings.toml
